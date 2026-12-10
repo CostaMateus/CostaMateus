@@ -3,18 +3,24 @@ name: Waka Readme
 on:
   workflow_dispatch:
   schedule:
-    # Runs at 00:00AM UTC
+    # Runs at 00:00 UTC (21:00 in Brasilia)
     - cron: '0 0 * * *'
+
+permissions:
+  contents: write
 
 jobs:
   update-readme:
     name: Update this repo's README
     runs-on: ubuntu-latest
+
     steps:
       - uses: anmol098/waka-readme-stats@master
         with:
           WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
           GH_TOKEN: ${{ secrets.GH_TOKEN }}
+          PUSH_TOKEN: ${{ github.token }}
+
           SHOW_UPDATED_DATE: "True"
           SHOW_LINES_OF_CODE: "True"
           SHOW_TOTAL_CODE_TIME: "True"
@@ -24,10 +30,12 @@ jobs:
           SHOW_LANGUAGE: "True"
           SHOW_TIMEZONE: "True"
           SHOW_SHORT_INFO: "True"
+
           SHOW_OS: "False"
           SHOW_PROJECTS: "False"
           SHOW_EDITORS: "False"
           SHOW_LANGUAGE_PER_REPO: "False"
           SHOW_LOC_CHART: "False"
+
           LOCALE: "pt"
           SYMBOL_VERSION: "3"

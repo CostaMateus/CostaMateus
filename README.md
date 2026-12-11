@@ -16,22 +16,11 @@ class About extends Me
     public function getAbout(): array
     {
         return [
-            'Atuo em engenharia de software com foco em arquitetura, liderança técnica e modernização de sistemas legados. Trabalho da definição de requisitos e das decisões de arquitetura à implementação, validação e entrega em produção.',
-            'Na Ação Engenharia, sou responsável pelo desenvolvimento, pela manutenção e pela evolução técnica do CONSEN, uma plataforma de gestão e inteligência energética. Conduzo sua modernização incremental em produção, preservando as regras de negócio, as permissões e a continuidade da operação.',
-        ];
-    }
-
-    public function getFeaturedProjects(): array
-    {
-        return [
-            'BracketSmith' => [
-                'description' => 'Ferramenta de linha de comando para padronizar o espaçamento de colchetes em PHP, preservando quebras de linha, indentação e atributos PHP.',
-                'url' => 'https://github.com/CostaMateus/bracketsmith',
-            ],
-            'Portfólio profissional' => [
-                'description' => 'Site bilíngue com currículo, projetos e artigos, organizado como um monólito modular em Laravel.',
-                'url' => 'https://costamateus.com.br/',
-            ],
+            'Atuo em engenharia de software com foco em arquitetura, liderança técnica e modernização de sistemas legados.',
+            'Trabalho da definição de requisitos e das decisões de arquitetura à implementação, validação e entrega em produção.',
+            'Na Ação Engenharia, sou responsável pelo desenvolvimento, pela manutenção e pela evolução técnica do CONSEN',
+            'Plataforma de gestão consumo e inteligência energética.',
+            'Conduzo sua modernização incremental em produção, preservando as regras de negócio, as permissões e a continuidade da operação.',
         ];
     }
 

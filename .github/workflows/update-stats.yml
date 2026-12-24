@@ -39,5 +39,5 @@ jobs:
           SHOW_AI_CODING: "False"
           SHOW_AI_CODE_TIME: "False"
 
-          LOCALE: "pt"
+          LOCALE: "en"
           SYMBOL_VERSION: "3"

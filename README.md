@@ -6,19 +6,19 @@
 
 <div align="center" >
     <a href="https://costamateus.com.br/" >
-        <img align="center" alt="Site Mateus" width="30px" src="https://www.costamateus.com.br/favicon.ico" />
+        <img align="center" alt="Mateus's Website" width="30px" src="https://www.costamateus.com.br/favicon.ico" />
     </a>
     &nbsp;&nbsp;
     <a href="https://www.linkedin.com/in/costamateus6/" >
-        <img align="center" alt="LinkedIn Mateus" width="30px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />
+        <img align="center" alt="Mateus's LinkedIn" width="30px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />
     </a>
     &nbsp;&nbsp;
     <a href="https://www.instagram.com/mateuslc6/" >
-        <img align="center" alt="Instagram Mateus" width="30px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />
+        <img align="center" alt="Mateus's Instagram" width="30px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />
     </a>
     &nbsp;&nbsp;
     <a href="https://www.facebook.com/costamateus6/" >
-        <img align="center" alt="Facebook Mateus" width="30px" src="https://cdn.jsdelivr.net/npm/simple-icons@3.13.0/icons/facebook.svg" />
+        <img align="center" alt="Mateus's Facebook" width="30px" src="https://cdn.jsdelivr.net/npm/simple-icons@3.13.0/icons/facebook.svg" />
     </a>
 </div>
 
@@ -36,7 +36,7 @@
 
 <br>
 
-## 💼 Sobre Mim
+## 💼 About Me
 ```php
 <?php
 
@@ -55,116 +55,116 @@ class About extends Me
     public function getAbout(): array
     {
         return [
-            'Atuo em engenharia de software com foco em arquitetura, liderança técnica e modernização de sistemas legados.',
-            'Trabalho da definição de requisitos e das decisões de arquitetura à implementação, validação e entrega em produção.',
-            'Na Ação Engenharia, sou responsável pelo desenvolvimento, pela manutenção e pela evolução técnica do CONSEN',
-            'Plataforma de gestão consumo e inteligência energética.',
-            'Conduzo sua modernização incremental em produção, preservando as regras de negócio, as permissões e a continuidade da operação.',
+            'I work in software engineering with a focus on architecture, technical leadership, and legacy system modernization.',
+            'I work across the entire development lifecycle, from requirements definition and architectural decisions to implementation, validation, and production delivery.',
+            'At Ação Engenharia, I am responsible for the development, maintenance, and technical evolution of CONSEN.',
+            'An energy consumption management and intelligence platform.',
+            'I lead its incremental modernization in production, preserving business rules, permissions, and operational continuity.',
         ];
     }
 
     public function getKnowledge(): array
     {
         return [
-            'Engenharia de software' => [
-                'Engenharia de software',
-                'Arquitetura de software',
-                'Design de software',
-                'Design de sistemas',
-                'Padrões de projeto',
-                'Código limpo',
-                'Refatoração',
-                'Gestão de dívida técnica',
+            'Software Engineering' => [
+                'Software Engineering',
+                'Software Architecture',
+                'Software Design',
+                'System Design',
+                'Design Patterns',
+                'Clean Code',
+                'Refactoring',
+                'Technical Debt Management',
             ],
-            'Liderança e estratégia' => [
-                'Liderança técnica',
-                'Modernização de sistemas legados',
-                'Planejamento técnico',
-                'Análise de requisitos',
-                'Documentação técnica',
-                'Gestão de riscos',
-                'Desenvolvimento de produto',
-                'Ciclo de desenvolvimento de software',
+            'Leadership and Strategy' => [
+                'Technical Leadership',
+                'Legacy System Modernization',
+                'Technical Planning',
+                'Requirements Analysis',
+                'Technical Documentation',
+                'Risk Management',
+                'Product Development',
+                'Software Development Lifecycle',
             ],
-            'Backend e integrações' => [
+            'Backend and Integrations' => [
                 'PHP',
                 'Laravel',
                 'MySQL',
-                'APIs REST',
+                'REST APIs',
                 'Composer',
-                'Programação orientada a objetos',
+                'Object-Oriented Programming',
                 'Google Cloud Platform',
-                'Integração de sistemas',
+                'System Integration',
             ],
-            'Frontend e operações' => [
+            'Frontend and Operations' => [
                 'JavaScript',
                 'Bootstrap',
                 'HTML5',
                 'CSS',
-                'Design systems',
+                'Design Systems',
                 'Git',
                 'Apache',
-                'Gestão de releases',
+                'Release Management',
             ],
         ];
     }
 }
 ```
 
-## 🛠️ Especialidades
+## 🛠️ Areas of Expertise
 
-- 💻 **Desenvolvimento Full-Stack** - Sites e aplicações web completas
-- 🔌 **Plugins WordPress** - Desenvolvimento de soluções personalizadas
-- 🔄 **Integrações via API** - Conexão entre diferentes sistemas e plataformas
-- 🛒 **E-commerce** - Implementação de lojas virtuais e sistemas de pagamento
-- ⚙️ **Migração e Modernização de Sistemas PHP** – Atualização de aplicações legadas (ex: PHP 5 → PHP 8, reescrita em Laravel) com foco em performance, segurança e manutenibilidade
+- 💻 **Full-Stack Development** - End-to-end website and web application development
+- 🔌 **WordPress Plugins** - Custom solution development
+- 🔄 **API Integrations** - Connecting different systems and platforms
+- 🛒 **E-commerce** - Implementation of online stores and payment systems
+- ⚙️ **PHP System Migration and Modernization** – Upgrading legacy applications (e.g., PHP 5 → PHP 8, rewriting in Laravel) with a focus on performance, security, and maintainability
 
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-4%2C596%20hrs%2052%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Visualizac%C3%B5es%20do%20perfil-3-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-3-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/Desde%20o%20Hello%20World%20eu%20escrevi-191.57%20million%20linhas%20de%20c%C3%B3digo-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/Since%20Hello%20World%20I%20have%20written-191.57%20million%20lines%20of%20code-blue?style=flat)
 
-**🐱 Meus dados no GitHub** 
+**🐱 My GitHub Data** 
 
-> 📦 3.4 MB Usado no armazenamento do GitHub 
+> 📦 3.4 MB Used in GitHub Storage 
  > 
-> 🏆 4,128 Contribuições no ano de 2026
+> 🏆 4,128 Contributions in 2026
  > 
-> 💼 Aberto para contratação
+> 💼 Available for Hire
  > 
-> 📜 53 Repositórios Públicos 
+> 📜 53 Public Repositories 
  > 
-> 🔑 26 Repositórios Privados 
+> 🔑 26 Private Repositories 
  > 
-**Eu sou diurno 🐤** 
+**I am a daytime coder 🐤** 
 
 ```text
-🌞 Manhã                  17168 commits       ⬛⬛⬛⬛⬛⬛⬛⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   30.76 % 
-🌆 Tarde                  23794 commits       ⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   42.64 % 
-🌃 Noite                  13971 commits       ⬛⬛⬛⬛⬛⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   25.04 % 
-🌙 Madrugada              871 commits         ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   01.56 % 
+🌞 Morning                17168 commits       ⬛⬛⬛⬛⬛⬛⬛⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   30.76 % 
+🌆 Afternoon              23794 commits       ⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   42.64 % 
+🌃 Evening                13971 commits       ⬛⬛⬛⬛⬛⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   25.04 % 
+🌙 Late Night             871 commits         ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   01.56 % 
 ```
-📅 **Sou mais produtivo em Quarta-Feira** 
+📅 **I am most productive on Wednesday** 
 
 ```text
-Segunda-Feira            9474 commits        ⬛⬛⬛⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   16.98 % 
-Terça-Feira              10690 commits       ⬛⬛⬛⬛⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   19.16 % 
-Quarta-Feira             11497 commits       ⬛⬛⬛⬛⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   20.60 % 
-Quinta-Feira             9798 commits        ⬛⬛⬛⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   17.56 % 
-Sexta-Feira              9006 commits        ⬛⬛⬛⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   16.14 % 
-Sábado                   3847 commits        ⬛⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   06.89 % 
-Domingo                  1492 commits        ⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   02.67 % 
+Monday                   9474 commits        ⬛⬛⬛⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   16.98 % 
+Tuesday                  10690 commits       ⬛⬛⬛⬛⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   19.16 % 
+Wednesday                11497 commits       ⬛⬛⬛⬛⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   20.60 % 
+Thursday                 9798 commits        ⬛⬛⬛⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   17.56 % 
+Friday                   9006 commits        ⬛⬛⬛⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   16.14 % 
+Saturday                 3847 commits        ⬛⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   06.89 % 
+Sunday                   1492 commits        ⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   02.67 % 
 ```
 
 
-📊 **Esta semana eu gastei meu tempo em** 
+📊 **This week I spent my time on** 
 
 ```text
-🕑︎ Fuso horário: America/Sao_Paulo
+🕑︎ Time Zone: America/Sao_Paulo
 
-💬 Linguagens de programação: 
+💬 Programming Languages: 
 Other                    36 hrs 17 mins      ⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   57.52 % 
 PHP                      9 hrs 41 mins       ⬛⬛⬛⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   15.38 % 
 Markdown                 6 hrs 25 mins       ⬛⬛⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   10.20 % 
